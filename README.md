@@ -12,7 +12,9 @@ The static promotional website for **MND Navigator UK**, an independent iOS app 
 ## Project files
 
 ```text
-dist/index.html              # Website page, styles, and copy-message button
+dist/index.html              # Homepage and copy-message button
+dist/privacy.html            # App privacy policy
+dist/site.css                # Shared website styles
 dist/mnd-navigator-logo.png  # Site and app mark
 .github/workflows/deploy.yml # GitHub Pages deployment workflow
 README.md
@@ -22,7 +24,7 @@ README.md
 
 Open `dist/index.html` directly in a browser, or serve the repository with a static server such as VS Code Live Server. No installation or build step is required.
 
-To make changes, edit `dist/index.html` and preview it again. Keep `mnd-navigator-logo.png` beside the HTML file because the page references it with a relative path.
+To make changes, edit `dist/index.html`, `dist/privacy.html` or `dist/site.css` and preview it again. Keep `mnd-navigator-logo.png` beside the HTML file because the page references it with a relative path.
 
 ## Deployment
 
