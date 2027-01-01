@@ -28,6 +28,7 @@ jobs:
         run: |
           test -s dist/index.html
           test -s dist/privacy.html
+          test -s dist/site.css
           test -s dist/mnd-navigator-logo.png
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
