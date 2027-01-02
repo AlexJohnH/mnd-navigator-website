@@ -27,6 +27,7 @@ jobs:
       - name: Validate static site
         run: |
           test -s dist/index.html
+          test -s dist/main.js
           test -s dist/privacy.html
           test -s dist/site.css
           test -s dist/mnd-navigator-logo.png
