@@ -14,7 +14,8 @@ The static promotional website for **MND Navigator UK**, an independent iOS app 
 ```text
 dist/index.html              # Homepage
 dist/main.js                 # Copy-message button and manual copy fallback
-dist/privacy.html            # App privacy policy
+dist/privacy.html            # App and website privacy policy
+dist/analytics.js            # Browser preference and conditional Cloudflare Web Analytics
 dist/site.css                # Shared website styles
 dist/mnd-navigator-logo.png  # Site and app mark
 .github/workflows/deploy.yml # GitHub Pages deployment workflow
