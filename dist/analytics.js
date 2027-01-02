@@ -5,7 +5,8 @@
   let enabled;
 
   function render() {
-    toggle.textContent = enabled ? 'Turn off analytics' : 'Turn on analytics';
+    toggle.setAttribute('aria-checked', String(enabled));
+    document.getElementById('analytics-state').textContent = enabled ? 'On' : 'Off';
   }
 
   function storageUnavailable() {

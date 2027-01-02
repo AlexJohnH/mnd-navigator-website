@@ -40,7 +40,10 @@
 <p>Your browser sends Cloudflare information about the page you visit, your browser and how the page performs. Cloudflare Web Analytics does not use tracking cookies or fingerprint visitors. Read <a href="https://developers.cloudflare.com/web-analytics/about/">how Cloudflare Web Analytics works</a> and the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 <p>Analytics is on by default. Changes apply from the next page load and do not remove statistics already collected. We save your choice in this browser’s local storage until you change it or clear site data. Choose separately on each browser and device.</p>
 <div class="analytics-choice" hidden>
-  <button type="button" id="analytics-toggle"></button>
+  <button type="button" id="analytics-toggle" role="switch" aria-checked="false" aria-labelledby="analytics-label">
+    <span id="analytics-label">Website analytics</span>
+    <span id="analytics-state" aria-hidden="true"></span>
+  </button>
   <span role="status" id="analytics-status"></span>
 </div>
 <noscript><p>JavaScript is disabled, so website analytics is off.</p></noscript>
