@@ -46,8 +46,6 @@
 <section class="section" style="padding-top:38px;padding-bottom:38px"><div class="wrap"><aside class="notice"><div><b>Independent project. Not medical advice.</b><p>MND Navigator UK is a personal project and is not affiliated with, endorsed by, or operated by any charity, healthcare provider or government organisation. It aims to signpost support, not replace advice from your care team or the services themselves.</p></div></aside></div></section>
 </main>
 <footer><div class="wrap foot-grid"><a class="brand" href="#"><img class="brand-logo" src="mnd-navigator-logo.png" alt="" width="53" height="53"><span>MND <span class="wordmark-teal">Navigator</span> UK</span></a><p>Built with love, inspired by a personal story. © 2027</p><a href="privacy.html">App privacy policy</a><a href="#main">Back to top</a></div></footer>
-<script>
-document.getElementById('copy').addEventListener('click',async()=>{const area=document.getElementById('message'),status=document.getElementById('feedback');try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(area.value);status.textContent='Message copied. Nothing has been sent.';}catch{area.focus();area.select();status.textContent='Message selected. Use your device’s copy command.';}});
-</script>
+<script src="main.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89f17a87ad844913835f1d39e9137c40"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
