@@ -14,6 +14,9 @@
 .foot-links{grid-column:2;grid-row:1/3;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .foot-links a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;font-weight:600;text-decoration:none}
 .foot-links a:hover{text-decoration:underline}
+.analytics-choice:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:0 12px;margin-top:16px;color:var(--grey);font-size:14px}
+.analytics-choice button{min-height:44px;padding:0;border:0;background:none;color:var(--teal);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.analytics-choice [role=status]:empty{display:none}
 @media(max-width:760px){
   .foot-grid{grid-template-columns:1fr}
   .foot-links{grid-area:auto;gap:0 20px;margin-top:12px}

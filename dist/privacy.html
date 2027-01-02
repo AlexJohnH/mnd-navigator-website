@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>App Privacy Policy | MND Navigator UK</title>
-<meta name="description" content="How MND Navigator UK for iOS stores your plan, how to delete your data and how to contact Alex about privacy.">
+<title>Privacy Policy | MND Navigator UK</title>
+<meta name="description" content="How the MND Navigator UK app stores your plan, how website analytics works and how to manage your privacy.">
 <link rel="icon" href="mnd-navigator-logo.png" type="image/png">
 <meta name="theme-color" content="#087c6d">
 <link rel="stylesheet" href="site.css">
@@ -14,11 +14,11 @@
 <header class="header"><div class="wrap"><a class="brand" href="index.html" aria-label="MND Navigator UK home"><img class="brand-logo" src="mnd-navigator-logo.png" alt="" width="53" height="53"><span>MND <span class="wordmark-teal">Navigator</span><small>UK</small></span></a><nav aria-label="Main navigation"><a href="index.html#mission">Our mission</a><a href="index.html#features">App features</a><a href="index.html#beta" class="button">Beta interest</a></nav></div></header>
 <main id="main" class="policy">
 <div class="hero"><div class="wrap">
-<h1>App <span>Privacy Policy</span></h1>
-<p class="updated">MND Navigator UK for iOS · Last updated <time datetime="2027-01-01">1 January 2027</time></p>
+<h1>Privacy <span>Policy</span></h1>
+<p class="updated">MND Navigator UK app and website · Last updated <time datetime="2027-01-02">2 January 2027</time></p>
 </div></div>
 <div class="wrap policy-copy">
-<h2>Your choices</h2>
+<h2>App privacy and your choices</h2>
 <p>MND Navigator UK is an independent app developed by Alex. You can use it without an account and skip personalisation. The app does not send your answers or your plan to Alex, advertisers or analytics services.</p>
 <h2>What stays on your device</h2>
 <p>If you personalise your plan, the app stores your UK nation, role and support preferences to suggest relevant steps and resources. Your role may reveal an MND diagnosis.</p>
@@ -32,9 +32,20 @@
 <li><strong>Clear all local data</strong> to remove your answers, progress, pause dates, saved resources and recently viewed resources.</li>
 </ul>
 <p>Repeat on each device you use. Alex cannot see or delete your local plan remotely.</p>
-<h2>This website and external links</h2>
+<h2>Website privacy</h2>
+<p>Visiting this website does not give us access to your app answers, saved resources or plan.</p>
 <p>GitHub Pages hosts this website. When you visit a page, including this policy, GitHub logs and stores your IP address for security. Read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details.</p>
-<p>Opening a resource or TikTok from the app takes you to another service. Its privacy policy applies. The app does not attach your plan to these links.</p>
+<h3 id="analytics">Website analytics</h3>
+<p>We use Cloudflare Web Analytics to see which pages people visit and how quickly they load. We use these statistics to improve the website, not to profile visitors or target advertising.</p>
+<p>Your browser sends Cloudflare information about the page you visit, your browser and how the page performs. Cloudflare Web Analytics does not use tracking cookies or fingerprint visitors. Read <a href="https://developers.cloudflare.com/web-analytics/about/">how Cloudflare Web Analytics works</a> and the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+<p>Analytics is on by default. Changes apply from the next page load and do not remove statistics already collected. We save your choice in this browser’s local storage until you change it or clear site data. Choose separately on each browser and device.</p>
+<div class="analytics-choice" hidden>
+  <button type="button" id="analytics-toggle"></button>
+  <span role="status" id="analytics-status"></span>
+</div>
+<noscript><p>JavaScript is disabled, so website analytics is off.</p></noscript>
+<h3>External links</h3>
+<p>Opening a resource or TikTok from the app or website takes you to another service. Its privacy policy applies. The app does not attach your plan to these links.</p>
 <h2>Email and privacy requests</h2>
 <p>If you email Alex, email providers process your address and message so Alex can respond. Alex keeps correspondence only as long as needed to deal with your request, unless the law requires longer. Please do not send medical details.</p>
 <p>For privacy questions or to request access, correction or deletion of correspondence, email Alex at <a href="mailto:alexjohnhunter@yahoo.co.uk?subject=MND%20Navigator%20UK%3A%20Privacy%20enquiry">alexjohnhunter@yahoo.co.uk</a>.</p>
@@ -47,6 +58,7 @@
     <p>Built with love, inspired by a personal story. © 2027</p>
     <div class="foot-links">
       <a href="index.html">Back to home</a>
+      <a href="#analytics">Analytics Settings</a>
       <a class="tiktok" href="https://www.tiktok.com/@mnd.navigator.uk" aria-label="Follow MND Navigator UK on TikTok">
         <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
           <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-2.22-.07-4.45-.83-6.03-2.41v8.77a7.44 7.44 0 1 1-7.43-7.44c.45 0 .89.04 1.32.12v4.12a3.46 3.46 0 1 0 2.24 3.24Z"/>
@@ -56,6 +68,6 @@
     </div>
   </div>
 </footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89f17a87ad844913835f1d39e9137c40"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="analytics.js"></script>
 </body>
 </html>
